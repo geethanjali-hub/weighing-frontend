@@ -1,4 +1,4 @@
-const API_URL = 'https://weighing-backend.vercel.app/api';
+const API_URL = 'https://weighing-backend.onrender.com/api';
 
 export const fetchStats = async () => {
     const response = await fetch(`${API_URL}/dashboard/stats`);
