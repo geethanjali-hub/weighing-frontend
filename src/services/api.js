@@ -1,4 +1,4 @@
-const API_URL = 'https://weighing-backend.onrender.com/api';
+const API_URL = 'https://weighing-backend.onrender.com';
 
 export const fetchStats = async () => {
     const response = await fetch(`${API_URL}/dashboard/stats`);
